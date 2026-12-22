@@ -2,4 +2,4 @@
 
 Private distribution repository for OPSIE Android APK releases.
 
-The initial uploaded APK is a test/distribution build signed with a local Android debug key. It is not the final production-signed release. Do not treat it as a Play Store or production trust artifact.
+Current release: `v0.1.0` — `OPSIE-v0.1.0-arm64.apk` (alpha build, arm64-v8a, signed with the local Android debug key for device testing). This is a test/distribution build, not a production-signed or Play Store release. Replace with a production keystore before public distribution.
